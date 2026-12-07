@@ -1,0 +1,11 @@
+StudentID,StudentName,Gender,Department,Attendance,StudyHours,AssignmentMarks,InternalAssessmentMarks,PythonMarks,DBMSMarks,AIMarks,FinalExamMarks
+1001,Aarav, Male,BCA,92,3.5,85,82,88,79,91,86
+1002,Diya,Female,BCA,78,2.0,72,75,70,74,76,73
+1003,Kabir,Male,MCA,95,4.5,90,88,92,89,94,91
+1004,Anaya,Female,BCA,65,1.5,60,62,58,65,61,59
+1005,Ishaan,Male,MCA,88,3.0,80,84,83,86,81,85
+1006,Meera,Female,BCA,98,5.0,95,93,97,94,96,98
+1007,Vihaan,Male,BCA,72,2.5,68,70,66,72,69,67
+1008,Sara,Female,MCA,85,3.8,86,87,89,84,90,88
+1009,Reyansh,Male,BCA,55,1.0,50,54,48,56,52,49
+1010,Myra,Female,MCA,91,4.2,92,90,94,91,93,95
